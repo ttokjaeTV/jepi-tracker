@@ -86,6 +86,7 @@
 "LPLA":["Financials","sec-sic:6200"],
 "LYB":["Materials","wikipedia-sp500"],
 "MAA":["Real Estate","wikipedia-sp500"],
+"MAR":["Consumer Discretionary","wikipedia-sp500"],
 "MET":["Financials","wikipedia-sp500"],
 "MLM":["Materials","wikipedia-sp500"],
 "MNST":["Consumer Staples","wikipedia-sp500"],
