@@ -1,19 +1,19 @@
 {
- "asOf": "2026-12-07",
+ "asOf": "2026-12-08",
  "basis": "official",
  "source": "J.P. Morgan Asset Management JEPI Daily Holdings (엑셀)",
  "official": {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "source": "J.P. Morgan Asset Management JEPI Daily Holdings (엑셀)"
  },
  "summary": {
-  "stock": 85.4582,
-  "eln": 13.854,
-  "cash": 0.6877,
+  "stock": 85.6086,
+  "eln": 13.8927,
+  "cash": 0.4987,
   "other": 0,
-  "stockCount": 119,
+  "stockCount": 120,
   "elnCount": 15,
-  "totalMV": 45612431173.36
+  "totalMV": 45681225288.08
  },
  "items": [
   {
@@ -24,9 +24,9 @@
    "sector": "Financials",
    "industry": "Financial Services",
    "shares": 1434028.0,
-   "mv": 967323587.4,
-   "officialWeight": 2.11,
-   "weight": 2.120746
+   "mv": 971453588.04,
+   "officialWeight": 2.12,
+   "weight": 2.126593
   },
   {
    "symbol": "AAPL",
@@ -36,9 +36,9 @@
    "sector": "Information Technology",
    "industry": "Computers & Peripherals",
    "shares": 2621279.0,
-   "mv": 916032159.34,
-   "officialWeight": 2.0,
-   "weight": 2.008295
+   "mv": 928063829.95,
+   "officialWeight": 2.02,
+   "weight": 2.031609
   },
   {
    "symbol": "V",
@@ -48,9 +48,9 @@
    "sector": "Financials",
    "industry": "Financial Services",
    "shares": 2090277.0,
-   "mv": 906260496.12,
-   "officialWeight": 1.98,
-   "weight": 1.986872
+   "mv": 914433479.19,
+   "officialWeight": 1.99,
+   "weight": 2.001771
   },
   {
    "symbol": "MMM",
@@ -60,33 +60,9 @@
    "sector": "Industrials",
    "industry": "Industrial Conglomerates",
    "shares": 4630300.0,
-   "mv": 884757724.0,
+   "mv": 886656147.0,
    "officialWeight": 1.93,
-   "weight": 1.939729
-  },
-  {
-   "symbol": "NEE",
-   "name": "NEXTERA ENERGY INC COMMON",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Utilities",
-   "industry": "Electric Utilities",
-   "shares": 10035513.0,
-   "mv": 873390696.39,
-   "officialWeight": 1.91,
-   "weight": 1.914808
-  },
-  {
-   "symbol": "COST",
-   "name": "COSTCO WHOLESALE CORP",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Consumer Staples",
-   "industry": "Consumer Staples Distribution & Retail",
-   "shares": 787004.0,
-   "mv": 863130896.92,
-   "officialWeight": 1.88,
-   "weight": 1.892315
+   "weight": 1.940964
   },
   {
    "symbol": "AMZN",
@@ -96,9 +72,9 @@
    "sector": "Consumer Discretionary",
    "industry": "Broadline Retail",
    "shares": 3369540.0,
-   "mv": 860108780.4,
-   "officialWeight": 1.88,
-   "weight": 1.885689
+   "mv": 874159762.2,
+   "officialWeight": 1.9,
+   "weight": 1.913608
   },
   {
    "symbol": "META",
@@ -108,45 +84,33 @@
    "sector": "Communication Services",
    "industry": "Interactive Media & Services",
    "shares": 1313280.0,
-   "mv": 854419968.0,
+   "mv": 867579033.6,
+   "officialWeight": 1.89,
+   "weight": 1.899203
+  },
+  {
+   "symbol": "NEE",
+   "name": "NEXTERA ENERGY INC COMMON",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Utilities",
+   "industry": "Electric Utilities",
+   "shares": 10035513.0,
+   "mv": 856932455.07,
+   "officialWeight": 1.87,
+   "weight": 1.875896
+  },
+  {
+   "symbol": "COST",
+   "name": "COSTCO WHOLESALE CORP",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Consumer Staples",
+   "industry": "Consumer Staples Distribution & Retail",
+   "shares": 787004.0,
+   "mv": 854576163.44,
    "officialWeight": 1.86,
-   "weight": 1.873217
-  },
-  {
-   "symbol": "ABBV",
-   "name": "ABBVIE INC COMMON STOCK",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Health Care",
-   "industry": "Biotechnology",
-   "shares": 2775678.0,
-   "mv": 803197942.86,
-   "officialWeight": 1.75,
-   "weight": 1.760919
-  },
-  {
-   "symbol": "GOOGL",
-   "name": "ALPHABET INC-CL A -",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Communication Services",
-   "industry": "Interactive Media & Services",
-   "shares": 2783441.0,
-   "mv": 800935147.75,
-   "officialWeight": 1.75,
-   "weight": 1.755958
-  },
-  {
-   "symbol": "AVGO",
-   "name": "BROADCOM INC COMMON STOCK",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Information Technology",
-   "industry": "Semiconductors & Semiconductor Equipment",
-   "shares": 2572103.0,
-   "mv": 797917792.66,
-   "officialWeight": 1.74,
-   "weight": 1.749343
+   "weight": 1.870738
   },
   {
    "symbol": "MSFT",
@@ -156,9 +120,45 @@
    "sector": "Information Technology",
    "industry": "Software",
    "shares": 1728847.0,
-   "mv": 792797368.79,
+   "mv": 824452557.36,
+   "officialWeight": 1.8,
+   "weight": 1.804795
+  },
+  {
+   "symbol": "ABBV",
+   "name": "ABBVIE INC COMMON STOCK",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Health Care",
+   "industry": "Biotechnology",
+   "shares": 2775678.0,
+   "mv": 807472486.98,
+   "officialWeight": 1.76,
+   "weight": 1.767624
+  },
+  {
+   "symbol": "AVGO",
+   "name": "BROADCOM INC COMMON STOCK",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Information Technology",
+   "industry": "Semiconductors & Semiconductor Equipment",
+   "shares": 2572103.0,
+   "mv": 802599020.12,
+   "officialWeight": 1.75,
+   "weight": 1.756956
+  },
+  {
+   "symbol": "GOOGL",
+   "name": "ALPHABET INC-CL A -",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Communication Services",
+   "industry": "Interactive Media & Services",
+   "shares": 2783441.0,
+   "mv": 792028136.55,
    "officialWeight": 1.73,
-   "weight": 1.738117
+   "weight": 1.733815
   },
   {
    "symbol": "EOG",
@@ -168,9 +168,21 @@
    "sector": "Energy",
    "industry": "Oil, Gas & Consumable Fuels",
    "shares": 5149817.0,
-   "mv": 770464121.37,
+   "mv": 771030601.24,
    "officialWeight": 1.68,
-   "weight": 1.689154
+   "weight": 1.68785
+  },
+  {
+   "symbol": "NVDA",
+   "name": "NVIDIA CORP COMMON STOCK",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Information Technology",
+   "industry": "Semiconductors & Semiconductor Equipment",
+   "shares": 5926007.0,
+   "mv": 769551269.02,
+   "officialWeight": 1.68,
+   "weight": 1.684612
   },
   {
    "symbol": "JNJ",
@@ -180,9 +192,9 @@
    "sector": "Health Care",
    "industry": "Pharmaceuticals",
    "shares": 2853253.0,
-   "mv": 764415011.23,
+   "mv": 764215283.52,
    "officialWeight": 1.67,
-   "weight": 1.675892
+   "weight": 1.672931
   },
   {
    "symbol": "PM",
@@ -192,9 +204,9 @@
    "sector": "Consumer Staples",
    "industry": "Tobacco",
    "shares": 3962471.0,
-   "mv": 748669270.74,
+   "mv": 747361655.31,
    "officialWeight": 1.63,
-   "weight": 1.641371
+   "weight": 1.636037
   },
   {
    "symbol": "TT",
@@ -204,21 +216,9 @@
    "sector": "Industrials",
    "industry": "Building Products",
    "shares": 1817607.0,
-   "mv": 737421335.97,
-   "officialWeight": 1.61,
-   "weight": 1.616711
-  },
-  {
-   "symbol": "NVDA",
-   "name": "NVIDIA CORP COMMON STOCK",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Information Technology",
-   "industry": "Semiconductors & Semiconductor Equipment",
-   "shares": 5590114.0,
-   "mv": 731578219.18,
-   "officialWeight": 1.6,
-   "weight": 1.603901
+   "mv": 742837804.83,
+   "officialWeight": 1.62,
+   "weight": 1.626134
   },
   {
    "symbol": "LOW",
@@ -228,9 +228,9 @@
    "sector": "Consumer Discretionary",
    "industry": "Specialty Retail",
    "shares": 3067613.0,
-   "mv": 715827493.55,
-   "officialWeight": 1.56,
-   "weight": 1.569369
+   "mv": 706655330.68,
+   "officialWeight": 1.54,
+   "weight": 1.546927
   },
   {
    "symbol": "MDLZ",
@@ -239,10 +239,10 @@
    "secType": "DOMESTIC COMMON STOCK",
    "sector": "Consumer Staples",
    "industry": "Food Products",
-   "shares": 9580630.0,
-   "mv": 636153832.0,
-   "officialWeight": 1.39,
-   "weight": 1.394694
+   "shares": 9991824.0,
+   "mv": 669552126.24,
+   "officialWeight": 1.46,
+   "weight": 1.465705
   },
   {
    "symbol": "HWM",
@@ -252,9 +252,9 @@
    "sector": "Industrials",
    "industry": "Aerospace & Defense",
    "shares": 2709251.0,
-   "mv": 616300417.48,
-   "officialWeight": 1.34,
-   "weight": 1.351168
+   "mv": 620445571.51,
+   "officialWeight": 1.35,
+   "weight": 1.358207
   },
   {
    "symbol": "RTX",
@@ -264,9 +264,9 @@
    "sector": "Industrials",
    "industry": "Aerospace & Defense",
    "shares": 2884968.0,
-   "mv": 586110098.88,
+   "mv": 587350635.12,
    "officialWeight": 1.28,
-   "weight": 1.284979
+   "weight": 1.285759
   },
   {
    "symbol": "LRCX",
@@ -276,9 +276,9 @@
    "sector": "Information Technology",
    "industry": "Semiconductors & Semiconductor Equipment",
    "shares": 3037791.0,
-   "mv": 578456162.22,
-   "officialWeight": 1.26,
-   "weight": 1.268198
+   "mv": 574036176.32,
+   "officialWeight": 1.25,
+   "weight": 1.256613
   },
   {
    "symbol": "SO",
@@ -288,9 +288,9 @@
    "sector": "Utilities",
    "industry": "Electric Utilities",
    "shares": 5987799.0,
-   "mv": 571954560.48,
-   "officialWeight": 1.25,
-   "weight": 1.253944
+   "mv": 570697122.69,
+   "officialWeight": 1.24,
+   "weight": 1.249303
   },
   {
    "symbol": "LLY",
@@ -300,9 +300,9 @@
    "sector": "Health Care",
    "industry": "Pharmaceuticals",
    "shares": 388250.0,
-   "mv": 554630655.0,
-   "officialWeight": 1.21,
-   "weight": 1.215964
+   "mv": 552906825.0,
+   "officialWeight": 1.2,
+   "weight": 1.210359
   },
   {
    "symbol": "REGN",
@@ -312,9 +312,9 @@
    "sector": "Health Care",
    "industry": "Biotechnology",
    "shares": 511662.0,
-   "mv": 529687852.26,
-   "officialWeight": 1.16,
-   "weight": 1.16128
+   "mv": 542607317.76,
+   "officialWeight": 1.18,
+   "weight": 1.187813
   },
   {
    "symbol": "ECL",
@@ -324,9 +324,9 @@
    "sector": "Materials",
    "industry": "Chemicals",
    "shares": 1641470.0,
-   "mv": 507805159.2,
+   "mv": 508149867.9,
    "officialWeight": 1.11,
-   "weight": 1.113304
+   "weight": 1.112382
   },
   {
    "symbol": "ETN",
@@ -336,9 +336,9 @@
    "sector": "Industrials",
    "industry": "Electrical Equipment",
    "shares": 1531095.0,
-   "mv": 502520689.95,
+   "mv": 503760876.9,
    "officialWeight": 1.1,
-   "weight": 1.101719
+   "weight": 1.102774
   },
   {
    "symbol": "COP",
@@ -348,33 +348,9 @@
    "sector": "Energy",
    "industry": "Oil, Gas & Consumable Fuels",
    "shares": 3578086.0,
-   "mv": 486655476.86,
-   "officialWeight": 1.06,
-   "weight": 1.066936
-  },
-  {
-   "symbol": "ROST",
-   "name": "ROSS STORES INC COMMON",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Consumer Discretionary",
-   "industry": "Specialty Retail",
-   "shares": 2369908.0,
-   "mv": 465272188.1,
-   "officialWeight": 1.02,
-   "weight": 1.020056
-  },
-  {
-   "symbol": "SPX_30",
-   "name": "SPX_30",
-   "type": "eln",
-   "secType": "Equity Linked Notes",
-   "sector": "",
-   "industry": "",
-   "shares": 63686.0,
-   "mv": 464371413.77,
-   "officialWeight": 1.01,
-   "weight": 1.018081
+   "mv": 489303260.5,
+   "officialWeight": 1.07,
+   "weight": 1.071126
   },
   {
    "symbol": "PGR",
@@ -384,9 +360,21 @@
    "sector": "Financials",
    "industry": "Insurance",
    "shares": 2024175.0,
-   "mv": 464062360.5,
+   "mv": 468738204.75,
+   "officialWeight": 1.02,
+   "weight": 1.026107
+  },
+  {
+   "symbol": "SPX_30",
+   "name": "SPX_30",
+   "type": "eln",
+   "secType": "Equity Linked Notes",
+   "sector": "",
+   "industry": "",
+   "shares": 63686.0,
+   "mv": 465171929.34,
    "officialWeight": 1.01,
-   "weight": 1.017403
+   "weight": 1.0183
   },
   {
    "symbol": "SPX_29",
@@ -396,21 +384,9 @@
    "sector": "",
    "industry": "",
    "shares": 62401.0,
-   "mv": 462716569.26,
+   "mv": 464408489.11,
    "officialWeight": 1.01,
-   "weight": 1.014453
-  },
-  {
-   "symbol": "PEP",
-   "name": "PEPSICO INC COMMON STOCK",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Consumer Staples",
-   "industry": "Beverages",
-   "shares": 3355843.0,
-   "mv": 461931788.95,
-   "officialWeight": 1.01,
-   "weight": 1.012732
+   "weight": 1.016629
   },
   {
    "symbol": "SPX_28",
@@ -420,21 +396,33 @@
    "sector": "",
    "industry": "",
    "shares": 62257.0,
-   "mv": 461306814.58,
+   "mv": 462973883.18,
    "officialWeight": 1.01,
-   "weight": 1.011362
+   "weight": 1.013488
   },
   {
-   "symbol": "SPX_25",
-   "name": "SPX_25",
-   "type": "eln",
-   "secType": "Equity Linked Notes",
-   "sector": "",
-   "industry": "",
-   "shares": 60897.0,
-   "mv": 447759533.07,
-   "officialWeight": 0.98,
-   "weight": 0.981661
+   "symbol": "ROST",
+   "name": "ROSS STORES INC COMMON",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Consumer Discretionary",
+   "industry": "Specialty Retail",
+   "shares": 2369908.0,
+   "mv": 461349990.36,
+   "officialWeight": 1.01,
+   "weight": 1.009933
+  },
+  {
+   "symbol": "PEP",
+   "name": "PEPSICO INC COMMON STOCK",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Consumer Staples",
+   "industry": "Beverages",
+   "shares": 3355843.0,
+   "mv": 460086075.3,
+   "officialWeight": 1.0,
+   "weight": 1.007167
   },
   {
    "symbol": "NFLX",
@@ -444,9 +432,21 @@
    "sector": "Communication Services",
    "industry": "Entertainment",
    "shares": 7577656.0,
-   "mv": 446930150.88,
+   "mv": 450567425.76,
    "officialWeight": 0.98,
-   "weight": 0.979843
+   "weight": 0.98633
+  },
+  {
+   "symbol": "SPX_25",
+   "name": "SPX_25",
+   "type": "eln",
+   "secType": "Equity Linked Notes",
+   "sector": "",
+   "industry": "",
+   "shares": 60897.0,
+   "mv": 449140215.76,
+   "officialWeight": 0.98,
+   "weight": 0.983205
   },
   {
    "symbol": "SPX_27",
@@ -456,21 +456,9 @@
    "sector": "",
    "industry": "",
    "shares": 60323.0,
-   "mv": 444991668.91,
+   "mv": 446494775.77,
    "officialWeight": 0.97,
-   "weight": 0.975593
-  },
-  {
-   "symbol": "ETR",
-   "name": "ENTERGY CORP COMMON STOCK",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Utilities",
-   "industry": "Electric Utilities",
-   "shares": 4144085.0,
-   "mv": 444784643.05,
-   "officialWeight": 0.97,
-   "weight": 0.975139
+   "weight": 0.977414
   },
   {
    "symbol": "SPX_26",
@@ -480,9 +468,9 @@
    "sector": "",
    "industry": "",
    "shares": 60110.0,
-   "mv": 442453346.56,
+   "mv": 443946511.19,
    "officialWeight": 0.97,
-   "weight": 0.970028
+   "weight": 0.971836
   },
   {
    "symbol": "SPX_24",
@@ -492,9 +480,33 @@
    "sector": "",
    "industry": "",
    "shares": 60378.0,
-   "mv": 442332756.79,
+   "mv": 443648083.17,
    "officialWeight": 0.97,
-   "weight": 0.969764
+   "weight": 0.971183
+  },
+  {
+   "symbol": "ETR",
+   "name": "ENTERGY CORP COMMON STOCK",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Utilities",
+   "industry": "Electric Utilities",
+   "shares": 4144085.0,
+   "mv": 440557676.35,
+   "officialWeight": 0.96,
+   "weight": 0.964417
+  },
+  {
+   "symbol": "SPX_7",
+   "name": "SPX_7",
+   "type": "eln",
+   "secType": "Equity Linked Notes",
+   "sector": "",
+   "industry": "",
+   "shares": 60079.0,
+   "mv": 435998109.32,
+   "officialWeight": 0.95,
+   "weight": 0.954436
   },
   {
    "symbol": "C",
@@ -504,45 +516,9 @@
    "sector": "Financials",
    "industry": "Commercial Banks",
    "shares": 3742380.0,
-   "mv": 431271871.2,
-   "officialWeight": 0.94,
-   "weight": 0.945514
-  },
-  {
-   "symbol": "SPX_22",
-   "name": "SPX_22",
-   "type": "eln",
-   "secType": "Equity Linked Notes",
-   "sector": "",
-   "industry": "",
-   "shares": 58661.0,
-   "mv": 426342447.79,
-   "officialWeight": 0.93,
-   "weight": 0.934707
-  },
-  {
-   "symbol": "SRE",
-   "name": "SEMPRA COMMON STOCK USD 0",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Utilities",
-   "industry": "Multi-Utilities",
-   "shares": 5188339.0,
-   "mv": 424354246.81,
-   "officialWeight": 0.93,
-   "weight": 0.930348
-  },
-  {
-   "symbol": "EQIX",
-   "name": "EQUINIX INC REIT USD",
-   "type": "stock",
-   "secType": "REIT",
-   "sector": "Real Estate",
-   "industry": "Specialized REITs",
-   "shares": 420493.0,
-   "mv": 423793870.05,
+   "mv": 424236196.8,
    "officialWeight": 0.92,
-   "weight": 0.929119
+   "weight": 0.928688
   },
   {
    "symbol": "SPX_23",
@@ -552,21 +528,33 @@
    "sector": "",
    "industry": "",
    "shares": 57748.0,
-   "mv": 420864788.21,
+   "mv": 422303474.31,
    "officialWeight": 0.92,
-   "weight": 0.922698
+   "weight": 0.924457
   },
   {
-   "symbol": "AMD",
-   "name": "ADVANCED MICRO DEVICES",
+   "symbol": "SRE",
+   "name": "SEMPRA COMMON STOCK USD 0",
    "type": "stock",
    "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Information Technology",
-   "industry": "Semiconductors & Semiconductor Equipment",
-   "shares": 950004.0,
-   "mv": 407257214.76,
-   "officialWeight": 0.89,
-   "weight": 0.892865
+   "sector": "Utilities",
+   "industry": "Multi-Utilities",
+   "shares": 5188339.0,
+   "mv": 419580974.93,
+   "officialWeight": 0.91,
+   "weight": 0.918498
+  },
+  {
+   "symbol": "EQIX",
+   "name": "EQUINIX INC REIT USD",
+   "type": "stock",
+   "secType": "REIT",
+   "sector": "Real Estate",
+   "industry": "Specialized REITs",
+   "shares": 420493.0,
+   "mv": 417785025.08,
+   "officialWeight": 0.91,
+   "weight": 0.914566
   },
   {
    "symbol": "KO",
@@ -576,9 +564,21 @@
    "sector": "Consumer Staples",
    "industry": "Beverages",
    "shares": 4180474.0,
-   "mv": 402746865.16,
+   "mv": 405715001.7,
    "officialWeight": 0.88,
-   "weight": 0.882976
+   "weight": 0.888144
+  },
+  {
+   "symbol": "AMD",
+   "name": "ADVANCED MICRO DEVICES",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Information Technology",
+   "industry": "Semiconductors & Semiconductor Equipment",
+   "shares": 950004.0,
+   "mv": 398013675.84,
+   "officialWeight": 0.87,
+   "weight": 0.871285
   },
   {
    "symbol": "CPAY",
@@ -588,21 +588,9 @@
    "sector": "Financials",
    "industry": "Financial Services",
    "shares": 847653.0,
-   "mv": 393836536.86,
-   "officialWeight": 0.86,
-   "weight": 0.863441
-  },
-  {
-   "symbol": "CMG",
-   "name": "CHIPOTLE MEXICAN GRILL",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Consumer Discretionary",
-   "industry": "Hotels, Restaurants & Leisure",
-   "shares": 10142756.0,
-   "mv": 390090395.76,
+   "mv": 391903888.02,
    "officialWeight": 0.85,
-   "weight": 0.855228
+   "weight": 0.85791
   },
   {
    "symbol": "SPX_2",
@@ -612,21 +600,9 @@
    "sector": "",
    "industry": "",
    "shares": 52769.0,
-   "mv": 387857851.85,
+   "mv": 388513633.05,
    "officialWeight": 0.85,
-   "weight": 0.850334
-  },
-  {
-   "symbol": "SPX_3",
-   "name": "SPX_3",
-   "type": "eln",
-   "secType": "Equity Linked Notes",
-   "sector": "",
-   "industry": "",
-   "shares": 52905.0,
-   "mv": 387342982.67,
-   "officialWeight": 0.85,
-   "weight": 0.849205
+   "weight": 0.850489
   },
   {
    "symbol": "SPX_1",
@@ -636,33 +612,33 @@
    "sector": "",
    "industry": "",
    "shares": 52506.0,
-   "mv": 387334791.66,
+   "mv": 388275765.05,
    "officialWeight": 0.85,
-   "weight": 0.849187
+   "weight": 0.849968
   },
   {
-   "symbol": "SPX_4",
-   "name": "SPX_4",
+   "symbol": "SPX_3",
+   "name": "SPX_3",
    "type": "eln",
    "secType": "Equity Linked Notes",
    "sector": "",
    "industry": "",
-   "shares": 51322.0,
-   "mv": 381357484.34,
-   "officialWeight": 0.83,
-   "weight": 0.836082
+   "shares": 52905.0,
+   "mv": 387783426.63,
+   "officialWeight": 0.84,
+   "weight": 0.84889
   },
   {
-   "symbol": "SPX_5",
-   "name": "SPX_5",
-   "type": "eln",
-   "secType": "Equity Linked Notes",
-   "sector": "",
-   "industry": "",
-   "shares": 51343.0,
-   "mv": 381128247.05,
-   "officialWeight": 0.83,
-   "weight": 0.83558
+   "symbol": "CMG",
+   "name": "CHIPOTLE MEXICAN GRILL",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Consumer Discretionary",
+   "industry": "Hotels, Restaurants & Leisure",
+   "shares": 10142756.0,
+   "mv": 386946141.4,
+   "officialWeight": 0.84,
+   "weight": 0.847057
   },
   {
    "symbol": "SPX_6",
@@ -672,21 +648,33 @@
    "sector": "",
    "industry": "",
    "shares": 51309.0,
-   "mv": 380999997.31,
+   "mv": 382700542.22,
    "officialWeight": 0.83,
-   "weight": 0.835299
+   "weight": 0.837763
   },
   {
-   "symbol": "AJG",
-   "name": "ARTHUR J GALLAGHER & CO",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Financials",
-   "industry": "Insurance",
-   "shares": 1282812.0,
-   "mv": 373323948.24,
-   "officialWeight": 0.81,
-   "weight": 0.81847
+   "symbol": "SPX_4",
+   "name": "SPX_4",
+   "type": "eln",
+   "secType": "Equity Linked Notes",
+   "sector": "",
+   "industry": "",
+   "shares": 51322.0,
+   "mv": 382603448.17,
+   "officialWeight": 0.83,
+   "weight": 0.837551
+  },
+  {
+   "symbol": "SPX_5",
+   "name": "SPX_5",
+   "type": "eln",
+   "secType": "Equity Linked Notes",
+   "sector": "",
+   "industry": "",
+   "shares": 51343.0,
+   "mv": 382388705.51,
+   "officialWeight": 0.83,
+   "weight": 0.837081
   },
   {
    "symbol": "VRT",
@@ -696,45 +684,21 @@
    "sector": "Industrials",
    "industry": "Electrical Equipment",
    "shares": 2124933.0,
-   "mv": 371374540.41,
-   "officialWeight": 0.81,
-   "weight": 0.814196
+   "mv": 380044267.05,
+   "officialWeight": 0.83,
+   "weight": 0.831948
   },
   {
-   "symbol": "VRTX",
-   "name": "VERTEX PHARMACEUTICALS",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Health Care",
-   "industry": "Biotechnology",
-   "shares": 666080.0,
-   "mv": 363712984.0,
-   "officialWeight": 0.79,
-   "weight": 0.797399
-  },
-  {
-   "symbol": "AON",
-   "name": "AON PLC COMMON STOCK USD",
+   "symbol": "AJG",
+   "name": "ARTHUR J GALLAGHER & CO",
    "type": "stock",
    "secType": "DOMESTIC COMMON STOCK",
    "sector": "Financials",
    "industry": "Insurance",
-   "shares": 1071241.0,
-   "mv": 361265314.84,
-   "officialWeight": 0.79,
-   "weight": 0.792033
-  },
-  {
-   "symbol": "WMT",
-   "name": "WALMART INC COMMON STOCK",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Consumer Staples",
-   "industry": "Consumer Staples Distribution & Retail",
-   "shares": 2871379.0,
-   "mv": 360989767.88,
-   "officialWeight": 0.79,
-   "weight": 0.791428
+   "shares": 1278439.0,
+   "mv": 370069737.33,
+   "officialWeight": 0.81,
+   "weight": 0.810113
   },
   {
    "symbol": "PLTR",
@@ -744,9 +708,45 @@
    "sector": "Information Technology",
    "industry": "Software",
    "shares": 1991193.0,
-   "mv": 353556229.08,
-   "officialWeight": 0.77,
-   "weight": 0.775131
+   "mv": 367215813.06,
+   "officialWeight": 0.8,
+   "weight": 0.803866
+  },
+  {
+   "symbol": "WMT",
+   "name": "WALMART INC COMMON STOCK",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Consumer Staples",
+   "industry": "Consumer Staples Distribution & Retail",
+   "shares": 2871379.0,
+   "mv": 362683881.49,
+   "officialWeight": 0.79,
+   "weight": 0.793945
+  },
+  {
+   "symbol": "AON",
+   "name": "AON PLC COMMON STOCK USD",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Financials",
+   "industry": "Insurance",
+   "shares": 1071241.0,
+   "mv": 359958400.82,
+   "officialWeight": 0.78,
+   "weight": 0.787979
+  },
+  {
+   "symbol": "VRTX",
+   "name": "VERTEX PHARMACEUTICALS",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Health Care",
+   "industry": "Biotechnology",
+   "shares": 666080.0,
+   "mv": 359683200.0,
+   "officialWeight": 0.78,
+   "weight": 0.787376
   },
   {
    "symbol": "MU",
@@ -756,9 +756,9 @@
    "sector": "Information Technology",
    "industry": "Semiconductors & Semiconductor Equipment",
    "shares": 501577.0,
-   "mv": 340129395.24,
-   "officialWeight": 0.74,
-   "weight": 0.745695
+   "mv": 333623941.55,
+   "officialWeight": 0.73,
+   "weight": 0.730331
   },
   {
    "symbol": "DIS",
@@ -768,21 +768,21 @@
    "sector": "Communication Services",
    "industry": "Entertainment",
    "shares": 2500682.0,
-   "mv": 332440665.08,
+   "mv": 332765753.74,
    "officialWeight": 0.73,
-   "weight": 0.728838
+   "weight": 0.728452
   },
   {
-   "symbol": "T",
-   "name": "AT&T INC COMMON STOCK USD",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Communication Services",
-   "industry": "Diversified Telecommunication Services",
-   "shares": 12959882.0,
-   "mv": 297818088.36,
-   "officialWeight": 0.65,
-   "weight": 0.652932
+   "symbol": "JIMXX",
+   "name": "JPMORGAN PRIME MONEY",
+   "type": "cash",
+   "secType": "MONEY MARKET",
+   "sector": "",
+   "industry": "",
+   "shares": 313693272.0,
+   "mv": 313661902.83,
+   "officialWeight": 0.68,
+   "weight": 0.686632
   },
   {
    "symbol": "DOV",
@@ -792,33 +792,21 @@
    "sector": "Industrials",
    "industry": "Machinery",
    "shares": 1438018.0,
-   "mv": 297626585.46,
+   "mv": 296749394.48,
    "officialWeight": 0.65,
-   "weight": 0.652512
+   "weight": 0.649609
   },
   {
-   "symbol": "JIMXX",
-   "name": "JPMORGAN PRIME MONEY",
-   "type": "cash",
-   "secType": "MONEY MARKET",
-   "sector": "",
-   "industry": "",
-   "shares": 295817353.0,
-   "mv": 295817353.27,
-   "officialWeight": 0.65,
-   "weight": 0.648545
-  },
-  {
-   "symbol": "EMR",
-   "name": "EMERSON ELECTRIC CO",
+   "symbol": "T",
+   "name": "AT&T INC COMMON STOCK USD",
    "type": "stock",
    "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Industrials",
-   "industry": "Electrical Equipment",
-   "shares": 1797997.0,
-   "mv": 293235330.73,
-   "officialWeight": 0.64,
-   "weight": 0.642885
+   "sector": "Communication Services",
+   "industry": "Diversified Telecommunication Services",
+   "shares": 12959882.0,
+   "mv": 296651698.98,
+   "officialWeight": 0.65,
+   "weight": 0.649395
   },
   {
    "symbol": "UNH",
@@ -828,9 +816,21 @@
    "sector": "Health Care",
    "industry": "Health Care Providers & Services",
    "shares": 813916.0,
-   "mv": 291870277.6,
+   "mv": 294295747.28,
    "officialWeight": 0.64,
-   "weight": 0.639892
+   "weight": 0.644238
+  },
+  {
+   "symbol": "EMR",
+   "name": "EMERSON ELECTRIC CO",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Industrials",
+   "industry": "Electrical Equipment",
+   "shares": 1797997.0,
+   "mv": 291239554.06,
+   "officialWeight": 0.63,
+   "weight": 0.637548
   },
   {
    "symbol": "TMUS",
@@ -840,9 +840,9 @@
    "sector": "Communication Services",
    "industry": "Wireless Telecommunication Services",
    "shares": 1716165.0,
-   "mv": 289808783.55,
-   "officialWeight": 0.63,
-   "weight": 0.635372
+   "mv": 283750721.1,
+   "officialWeight": 0.62,
+   "weight": 0.621154
   },
   {
    "symbol": "SPGI",
@@ -851,22 +851,10 @@
    "secType": "DOMESTIC COMMON STOCK",
    "sector": "Financials",
    "industry": "Capital Markets",
-   "shares": 569719.0,
-   "mv": 270804532.27,
-   "officialWeight": 0.59,
-   "weight": 0.593708
-  },
-  {
-   "symbol": "BMY",
-   "name": "BRISTOL-MYERS SQUIBB CO",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Health Care",
-   "industry": "Pharmaceuticals",
-   "shares": 4100269.0,
-   "mv": 265246401.61,
-   "officialWeight": 0.58,
-   "weight": 0.581522
+   "shares": 582023.0,
+   "mv": 278562028.03,
+   "officialWeight": 0.61,
+   "weight": 0.609795
   },
   {
    "symbol": "VTR",
@@ -876,9 +864,9 @@
    "sector": "Real Estate",
    "industry": "Health Care REITs",
    "shares": 2934890.0,
-   "mv": 263699866.5,
-   "officialWeight": 0.58,
-   "weight": 0.578132
+   "mv": 263054190.7,
+   "officialWeight": 0.57,
+   "weight": 0.575847
   },
   {
    "symbol": "CMI",
@@ -888,21 +876,21 @@
    "sector": "Industrials",
    "industry": "Machinery",
    "shares": 599475.0,
-   "mv": 258439667.25,
-   "officialWeight": 0.56,
-   "weight": 0.566599
+   "mv": 261970575.0,
+   "officialWeight": 0.57,
+   "weight": 0.573475
   },
   {
-   "symbol": "CB",
-   "name": "CHUBB LTD COMMON STOCK",
+   "symbol": "BMY",
+   "name": "BRISTOL-MYERS SQUIBB CO",
    "type": "stock",
    "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Financials",
-   "industry": "Insurance",
-   "shares": 635834.0,
-   "mv": 240637735.64,
-   "officialWeight": 0.53,
-   "weight": 0.527571
+   "sector": "Health Care",
+   "industry": "Pharmaceuticals",
+   "shares": 4100269.0,
+   "mv": 254544699.52,
+   "officialWeight": 0.55,
+   "weight": 0.55722
   },
   {
    "symbol": "YUM",
@@ -912,9 +900,21 @@
    "sector": "Consumer Discretionary",
    "industry": "Hotels, Restaurants & Leisure",
    "shares": 1437652.0,
-   "mv": 240461673.52,
-   "officialWeight": 0.52,
-   "weight": 0.527185
+   "mv": 242301868.08,
+   "officialWeight": 0.53,
+   "weight": 0.530419
+  },
+  {
+   "symbol": "CB",
+   "name": "CHUBB LTD COMMON STOCK",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Financials",
+   "industry": "Insurance",
+   "shares": 635834.0,
+   "mv": 240936577.62,
+   "officialWeight": 0.53,
+   "weight": 0.52743
   },
   {
    "symbol": "TXN",
@@ -924,9 +924,9 @@
    "sector": "Information Technology",
    "industry": "Semiconductors & Semiconductor Equipment",
    "shares": 869516.0,
-   "mv": 238516933.96,
+   "mv": 240134233.72,
    "officialWeight": 0.52,
-   "weight": 0.522921
+   "weight": 0.525674
   },
   {
    "symbol": "DASH",
@@ -936,33 +936,9 @@
    "sector": "Consumer Discretionary",
    "industry": "Hotels, Restaurants & Leisure",
    "shares": 1313727.0,
-   "mv": 237245958.93,
-   "officialWeight": 0.52,
-   "weight": 0.520134
-  },
-  {
-   "symbol": "ACN",
-   "name": "ACCENTURE PLC COMMON",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Information Technology",
-   "industry": "IT Services",
-   "shares": 955944.0,
-   "mv": 237026314.8,
-   "officialWeight": 0.52,
-   "weight": 0.519653
-  },
-  {
-   "symbol": "AZO",
-   "name": "AUTOZONE INC COMMON STOCK",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Consumer Discretionary",
-   "industry": "Specialty Retail",
-   "shares": 72538.0,
-   "mv": 234809858.28,
-   "officialWeight": 0.51,
-   "weight": 0.514794
+   "mv": 228641047.08,
+   "officialWeight": 0.5,
+   "weight": 0.500514
   },
   {
    "symbol": "ISRG",
@@ -972,9 +948,21 @@
    "sector": "Health Care",
    "industry": "Health Care Equipment & Supplies",
    "shares": 532919.0,
-   "mv": 223468924.27,
+   "mv": 225515333.23,
    "officialWeight": 0.49,
-   "weight": 0.48993
+   "weight": 0.493672
+  },
+  {
+   "symbol": "ACN",
+   "name": "ACCENTURE PLC COMMON",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Information Technology",
+   "industry": "IT Services",
+   "shares": 888773.0,
+   "mv": 223926357.35,
+   "officialWeight": 0.49,
+   "weight": 0.490193
   },
   {
    "symbol": "CHD",
@@ -984,9 +972,21 @@
    "sector": "Consumer Staples",
    "industry": "Household Products",
    "shares": 1945249.0,
-   "mv": 220941381.42,
+   "mv": 219482444.67,
    "officialWeight": 0.48,
-   "weight": 0.484389
+   "weight": 0.480465
+  },
+  {
+   "symbol": "AZO",
+   "name": "AUTOZONE INC COMMON STOCK",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Consumer Discretionary",
+   "industry": "Specialty Retail",
+   "shares": 72538.0,
+   "mv": 218988595.1,
+   "officialWeight": 0.48,
+   "weight": 0.479384
   },
   {
    "symbol": "VZ",
@@ -996,9 +996,9 @@
    "sector": "Communication Services",
    "industry": "Diversified Telecommunication Services",
    "shares": 4224771.0,
-   "mv": 205830843.12,
+   "mv": 207140522.13,
    "officialWeight": 0.45,
-   "weight": 0.45126
+   "weight": 0.453448
   },
   {
    "symbol": "FDX",
@@ -1008,21 +1008,9 @@
    "sector": "Industrials",
    "industry": "Air Freight & Logistics",
    "shares": 656272.0,
-   "mv": 202886488.8,
+   "mv": 202190840.48,
    "officialWeight": 0.44,
-   "weight": 0.444805
-  },
-  {
-   "symbol": "SYK",
-   "name": "STRYKER CORP COMMON STOCK",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Health Care",
-   "industry": "Health Care Equipment & Supplies",
-   "shares": 646357.0,
-   "mv": 202872071.59,
-   "officialWeight": 0.44,
-   "weight": 0.444774
+   "weight": 0.442613
   },
   {
    "symbol": "DE",
@@ -1032,21 +1020,9 @@
    "sector": "Industrials",
    "industry": "Machinery",
    "shares": 305132.0,
-   "mv": 201759381.04,
-   "officialWeight": 0.44,
-   "weight": 0.442334
-  },
-  {
-   "symbol": "USB",
-   "name": "US BANCORP COMMON STOCK",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Financials",
-   "industry": "Commercial Banks",
-   "shares": 3545772.0,
-   "mv": 199095097.8,
+   "mv": 199156605.08,
    "officialWeight": 0.43,
-   "weight": 0.436493
+   "weight": 0.43597
   },
   {
    "symbol": "XOM",
@@ -1056,9 +1032,33 @@
    "sector": "Energy",
    "industry": "Oil, Gas & Consumable Fuels",
    "shares": 1222852.0,
-   "mv": 198285451.8,
+   "mv": 199006934.48,
    "officialWeight": 0.43,
-   "weight": 0.434718
+   "weight": 0.435643
+  },
+  {
+   "symbol": "USB",
+   "name": "US BANCORP COMMON STOCK",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Financials",
+   "industry": "Commercial Banks",
+   "shares": 3545772.0,
+   "mv": 198598689.72,
+   "officialWeight": 0.43,
+   "weight": 0.434749
+  },
+  {
+   "symbol": "SYK",
+   "name": "STRYKER CORP COMMON STOCK",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Health Care",
+   "industry": "Health Care Equipment & Supplies",
+   "shares": 646357.0,
+   "mv": 197604262.04,
+   "officialWeight": 0.43,
+   "weight": 0.432572
   },
   {
    "symbol": "PG",
@@ -1068,21 +1068,9 @@
    "sector": "Consumer Staples",
    "industry": "Household Products",
    "shares": 1109845.0,
-   "mv": 196187300.65,
+   "mv": 196531352.6,
    "officialWeight": 0.43,
-   "weight": 0.430118
-  },
-  {
-   "symbol": "EW",
-   "name": "EDWARDS LIFESCIENCES CORP",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Health Care",
-   "industry": "Health Care Equipment & Supplies",
-   "shares": 1803922.0,
-   "mv": 194607105.36,
-   "officialWeight": 0.42,
-   "weight": 0.426654
+   "weight": 0.430223
   },
   {
    "symbol": "STX",
@@ -1092,9 +1080,21 @@
    "sector": "Information Technology",
    "industry": "Computers & Peripherals",
    "shares": 379220.0,
-   "mv": 193261888.6,
+   "mv": 194839443.8,
    "officialWeight": 0.42,
-   "weight": 0.423704
+   "weight": 0.42652
+  },
+  {
+   "symbol": "EW",
+   "name": "EDWARDS LIFESCIENCES CORP",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Health Care",
+   "industry": "Health Care Equipment & Supplies",
+   "shares": 1803922.0,
+   "mv": 193109850.1,
+   "officialWeight": 0.42,
+   "weight": 0.422734
   },
   {
    "symbol": "APH",
@@ -1104,9 +1104,9 @@
    "sector": "Information Technology",
    "industry": "Electronic Equipment, Instruments & Components",
    "shares": 2485398.0,
-   "mv": 189263057.7,
-   "officialWeight": 0.41,
-   "weight": 0.414937
+   "mv": 191251376.1,
+   "officialWeight": 0.42,
+   "weight": 0.418665
   },
   {
    "symbol": "TSLA",
@@ -1116,9 +1116,9 @@
    "sector": "Consumer Discretionary",
    "industry": "Automobiles",
    "shares": 490798.0,
-   "mv": 180672559.76,
+   "mv": 178994030.6,
    "officialWeight": 0.39,
-   "weight": 0.396104
+   "weight": 0.391833
   },
   {
    "symbol": "MCD",
@@ -1128,9 +1128,9 @@
    "sector": "Consumer Discretionary",
    "industry": "Hotels, Restaurants & Leisure",
    "shares": 623498.0,
-   "mv": 177117076.86,
-   "officialWeight": 0.39,
-   "weight": 0.388309
+   "mv": 176668158.3,
+   "officialWeight": 0.38,
+   "weight": 0.386741
   },
   {
    "symbol": "MDT",
@@ -1140,9 +1140,9 @@
    "sector": "Health Care",
    "industry": "Health Care Equipment & Supplies",
    "shares": 1857947.0,
-   "mv": 174869971.64,
+   "mv": 174089633.9,
    "officialWeight": 0.38,
-   "weight": 0.383382
+   "weight": 0.381097
   },
   {
    "symbol": "GD",
@@ -1152,21 +1152,9 @@
    "sector": "Industrials",
    "industry": "Aerospace & Defense",
    "shares": 457666.0,
-   "mv": 170489738.32,
-   "officialWeight": 0.37,
-   "weight": 0.373779
-  },
-  {
-   "symbol": "TMO",
-   "name": "THERMO FISHER SCIENTIFIC",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Health Care",
-   "industry": "Life Sciences Tools & Services",
-   "shares": 230252.0,
-   "mv": 163326953.68,
-   "officialWeight": 0.36,
-   "weight": 0.358076
+   "mv": 172508045.38,
+   "officialWeight": 0.38,
+   "weight": 0.377634
   },
   {
    "symbol": "FTNT",
@@ -1176,9 +1164,21 @@
    "sector": "Information Technology",
    "industry": "Software",
    "shares": 903473.0,
-   "mv": 152135818.47,
-   "officialWeight": 0.33,
-   "weight": 0.33354
+   "mv": 166740459.52,
+   "officialWeight": 0.36,
+   "weight": 0.365009
+  },
+  {
+   "symbol": "TMO",
+   "name": "THERMO FISHER SCIENTIFIC",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Health Care",
+   "industry": "Life Sciences Tools & Services",
+   "shares": 230252.0,
+   "mv": 164434465.8,
+   "officialWeight": 0.36,
+   "weight": 0.359961
   },
   {
    "symbol": "HUM",
@@ -1188,9 +1188,9 @@
    "sector": "Health Care",
    "industry": "Health Care Providers & Services",
    "shares": 348254.0,
-   "mv": 148899480.24,
+   "mv": 146632346.7,
    "officialWeight": 0.32,
-   "weight": 0.326445
+   "weight": 0.32099
   },
   {
    "symbol": "BURL",
@@ -1200,21 +1200,9 @@
    "sector": "Consumer Discretionary",
    "industry": "Specialty Retail",
    "shares": 645337.0,
-   "mv": 141399790.07,
+   "mv": 142813078.1,
    "officialWeight": 0.31,
-   "weight": 0.310003
-  },
-  {
-   "symbol": "KDP",
-   "name": "KEURIG DR PEPPER INC",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Consumer Staples",
-   "industry": "Beverages",
-   "shares": 3995612.0,
-   "mv": 138967385.36,
-   "officialWeight": 0.3,
-   "weight": 0.30467
+   "weight": 0.31263
   },
   {
    "symbol": "MRK",
@@ -1224,9 +1212,21 @@
    "sector": "Health Care",
    "industry": "Pharmaceuticals",
    "shares": 970981.0,
-   "mv": 138898832.05,
+   "mv": 139675616.85,
    "officialWeight": 0.3,
-   "weight": 0.30452
+   "weight": 0.305762
+  },
+  {
+   "symbol": "KDP",
+   "name": "KEURIG DR PEPPER INC",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Consumer Staples",
+   "industry": "Beverages",
+   "shares": 3995612.0,
+   "mv": 138208219.08,
+   "officialWeight": 0.3,
+   "weight": 0.302549
   },
   {
    "symbol": "MO",
@@ -1236,9 +1236,9 @@
    "sector": "Consumer Staples",
    "industry": "Tobacco",
    "shares": 1733752.0,
-   "mv": 137347833.44,
+   "mv": 136879720.4,
    "officialWeight": 0.3,
-   "weight": 0.301119
+   "weight": 0.299641
   },
   {
    "symbol": "AMAT",
@@ -1248,21 +1248,9 @@
    "sector": "Information Technology",
    "industry": "Semiconductors & Semiconductor Equipment",
    "shares": 405836.0,
-   "mv": 126645182.16,
+   "mv": 128398393.68,
    "officialWeight": 0.28,
-   "weight": 0.277655
-  },
-  {
-   "symbol": "CME",
-   "name": "CME GROUP INC COMMON",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Financials",
-   "industry": "Capital Markets",
-   "shares": 381194.0,
-   "mv": 122065942.68,
-   "officialWeight": 0.27,
-   "weight": 0.267616
+   "weight": 0.281075
   },
   {
    "symbol": "SCHW",
@@ -1272,9 +1260,21 @@
    "sector": "Financials",
    "industry": "Capital Markets",
    "shares": 1308129.0,
-   "mv": 119301364.8,
-   "officialWeight": 0.26,
-   "weight": 0.261554
+   "mv": 123186507.93,
+   "officialWeight": 0.27,
+   "weight": 0.269666
+  },
+  {
+   "symbol": "CME",
+   "name": "CME GROUP INC COMMON",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Financials",
+   "industry": "Capital Markets",
+   "shares": 379645.0,
+   "mv": 122469680.55,
+   "officialWeight": 0.27,
+   "weight": 0.268096
   },
   {
    "symbol": "BRK.B",
@@ -1284,9 +1284,9 @@
    "sector": "Financials",
    "industry": "Financial Services",
    "shares": 204126.0,
-   "mv": 117633731.28,
+   "mv": 117856228.62,
    "officialWeight": 0.26,
-   "weight": 0.257898
+   "weight": 0.257997
   },
   {
    "symbol": "AWK",
@@ -1296,9 +1296,9 @@
    "sector": "Utilities",
    "industry": "Water Utilities",
    "shares": 724783.0,
-   "mv": 115240497.0,
+   "mv": 114175065.99,
    "officialWeight": 0.25,
-   "weight": 0.252652
+   "weight": 0.249939
   },
   {
    "symbol": "TJX",
@@ -1308,9 +1308,9 @@
    "sector": "Consumer Discretionary",
    "industry": "Specialty Retail",
    "shares": 824415.0,
-   "mv": 113167447.05,
+   "mv": 112837681.05,
    "officialWeight": 0.25,
-   "weight": 0.248107
+   "weight": 0.247011
   },
   {
    "symbol": "AMT",
@@ -1320,9 +1320,9 @@
    "sector": "Real Estate",
    "industry": "Specialized REITs",
    "shares": 598154.0,
-   "mv": 112955401.36,
-   "officialWeight": 0.25,
-   "weight": 0.247642
+   "mv": 111711241.04,
+   "officialWeight": 0.24,
+   "weight": 0.244545
   },
   {
    "symbol": "ABT",
@@ -1332,9 +1332,9 @@
    "sector": "Health Care",
    "industry": "Health Care Equipment & Supplies",
    "shares": 977627.0,
-   "mv": 104087946.69,
+   "mv": 105261099.09,
    "officialWeight": 0.23,
-   "weight": 0.228201
+   "weight": 0.230425
   },
   {
    "symbol": "VMC",
@@ -1344,9 +1344,9 @@
    "sector": "Materials",
    "industry": "Construction Materials",
    "shares": 362008.0,
-   "mv": 101713387.76,
+   "mv": 100692525.2,
    "officialWeight": 0.22,
-   "weight": 0.222995
+   "weight": 0.220424
   },
   {
    "symbol": "ADSK",
@@ -1356,33 +1356,9 @@
    "sector": "Information Technology",
    "industry": "Software",
    "shares": 377153.0,
-   "mv": 89694526.46,
+   "mv": 90554435.3,
    "officialWeight": 0.2,
-   "weight": 0.196645
-  },
-  {
-   "symbol": "UNP",
-   "name": "UNION PACIFIC CORP COMMON",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Industrials",
-   "industry": "Ground Transportation",
-   "shares": 293767.0,
-   "mv": 87909774.75,
-   "officialWeight": 0.19,
-   "weight": 0.192732
-  },
-  {
-   "symbol": "MNST",
-   "name": "MONSTER BEVERAGE CORP",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Consumer Staples",
-   "industry": "Beverages",
-   "shares": 1897099.0,
-   "mv": 85729903.81,
-   "officialWeight": 0.19,
-   "weight": 0.187953
+   "weight": 0.198231
   },
   {
    "symbol": "CRWD",
@@ -1392,9 +1368,21 @@
    "sector": "Information Technology",
    "industry": "Software",
    "shares": 339203.0,
-   "mv": 83264160.41,
-   "officialWeight": 0.18,
-   "weight": 0.182547
+   "mv": 87253187.69,
+   "officialWeight": 0.19,
+   "weight": 0.191004
+  },
+  {
+   "symbol": "UNP",
+   "name": "UNION PACIFIC CORP COMMON",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Industrials",
+   "industry": "Ground Transportation",
+   "shares": 293767.0,
+   "mv": 86367498.0,
+   "officialWeight": 0.19,
+   "weight": 0.189066
   },
   {
    "symbol": "LDOS",
@@ -1404,9 +1392,21 @@
    "sector": "Industrials",
    "industry": "Professional Services",
    "shares": 602895.0,
-   "mv": 83109075.75,
+   "mv": 85810045.35,
+   "officialWeight": 0.19,
+   "weight": 0.187845
+  },
+  {
+   "symbol": "MNST",
+   "name": "MONSTER BEVERAGE CORP",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Consumer Staples",
+   "industry": "Beverages",
+   "shares": 1897099.0,
+   "mv": 83301617.09,
    "officialWeight": 0.18,
-   "weight": 0.182207
+   "weight": 0.182354
   },
   {
    "symbol": "BKNG",
@@ -1416,9 +1416,9 @@
    "sector": "Consumer Discretionary",
    "industry": "Hotels, Restaurants & Leisure",
    "shares": 547999.0,
-   "mv": 81481971.31,
+   "mv": 82923208.68,
    "officialWeight": 0.18,
-   "weight": 0.17864
+   "weight": 0.181526
   },
   {
    "symbol": "BKR",
@@ -1428,21 +1428,9 @@
    "sector": "Energy",
    "industry": "Energy Equipment & Services",
    "shares": 1669731.0,
-   "mv": 79612774.08,
-   "officialWeight": 0.17,
-   "weight": 0.174542
-  },
-  {
-   "symbol": "CVS",
-   "name": "CVS HEALTH CORP COMMON",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Health Care",
-   "industry": "Health Care Providers & Services",
-   "shares": 928130.0,
-   "mv": 77749450.1,
-   "officialWeight": 0.17,
-   "weight": 0.170457
+   "mv": 80414244.96,
+   "officialWeight": 0.18,
+   "weight": 0.176033
   },
   {
    "symbol": "ANET",
@@ -1452,9 +1440,21 @@
    "sector": "Information Technology",
    "industry": "Communications Equipment",
    "shares": 402925.0,
-   "mv": 77039260.0,
+   "mv": 78014338.5,
    "officialWeight": 0.17,
-   "weight": 0.1689
+   "weight": 0.17078
+  },
+  {
+   "symbol": "CVS",
+   "name": "CVS HEALTH CORP COMMON",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Health Care",
+   "industry": "Health Care Providers & Services",
+   "shares": 928130.0,
+   "mv": 77322510.3,
+   "officialWeight": 0.17,
+   "weight": 0.169265
   },
   {
    "symbol": "AFRM",
@@ -1464,9 +1464,9 @@
    "sector": "Financials",
    "industry": "Financial Services",
    "shares": 1207518.0,
-   "mv": 76049483.64,
+   "mv": 76629092.28,
    "officialWeight": 0.17,
-   "weight": 0.16673
+   "weight": 0.167747
   },
   {
    "symbol": "NXPI",
@@ -1476,9 +1476,9 @@
    "sector": "Information Technology",
    "industry": "Semiconductors & Semiconductor Equipment",
    "shares": 280922.0,
-   "mv": 72550915.72,
+   "mv": 71372728.85,
    "officialWeight": 0.16,
-   "weight": 0.15906
+   "weight": 0.156241
   },
   {
    "symbol": "AXP",
@@ -1488,33 +1488,9 @@
    "sector": "Financials",
    "industry": "Consumer Finance",
    "shares": 218037.0,
-   "mv": 67249151.91,
+   "mv": 67565305.56,
    "officialWeight": 0.15,
-   "weight": 0.147436
-  },
-  {
-   "symbol": "UPS",
-   "name": "UNITED PARCEL SERVICE INC",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Industrials",
-   "industry": "Air Freight & Logistics",
-   "shares": 503652.0,
-   "mv": 58458887.64,
-   "officialWeight": 0.13,
-   "weight": 0.128164
-  },
-  {
-   "symbol": "BX",
-   "name": "BLACKSTONE GROUP INC/THE",
-   "type": "stock",
-   "secType": "DOMESTIC COMMON STOCK",
-   "sector": "Financials",
-   "industry": "Capital Markets",
-   "shares": 471290.0,
-   "mv": 56342719.5,
-   "officialWeight": 0.12,
-   "weight": 0.123525
+   "weight": 0.147906
   },
   {
    "symbol": "HPE",
@@ -1524,9 +1500,33 @@
    "sector": "Information Technology",
    "industry": "Computers & Peripherals",
    "shares": 1274267.0,
-   "mv": 56029519.99,
+   "mv": 59903291.67,
+   "officialWeight": 0.13,
+   "weight": 0.131133
+  },
+  {
+   "symbol": "UPS",
+   "name": "UNITED PARCEL SERVICE INC",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Industrials",
+   "industry": "Air Freight & Logistics",
+   "shares": 503652.0,
+   "mv": 57693336.6,
+   "officialWeight": 0.13,
+   "weight": 0.126296
+  },
+  {
+   "symbol": "BX",
+   "name": "BLACKSTONE GROUP INC/THE",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Financials",
+   "industry": "Capital Markets",
+   "shares": 471290.0,
+   "mv": 56663196.7,
    "officialWeight": 0.12,
-   "weight": 0.122838
+   "weight": 0.12404
   },
   {
    "symbol": "TOST",
@@ -1536,9 +1536,9 @@
    "sector": "Financials",
    "industry": "Financial Services",
    "shares": 1467244.0,
-   "mv": 50972056.56,
+   "mv": 50986729.0,
    "officialWeight": 0.11,
-   "weight": 0.11175
+   "weight": 0.111614
   },
   {
    "symbol": "MCK",
@@ -1548,9 +1548,9 @@
    "sector": "Health Care",
    "industry": "Health Care Providers & Services",
    "shares": 41398.0,
-   "mv": 44713979.8,
+   "mv": 44892405.18,
    "officialWeight": 0.1,
-   "weight": 0.09803
+   "weight": 0.098273
   },
   {
    "symbol": "BDX",
@@ -1560,9 +1560,9 @@
    "sector": "Health Care",
    "industry": "Health Care Equipment & Supplies",
    "shares": 201606.0,
-   "mv": 44335175.46,
-   "officialWeight": 0.1,
-   "weight": 0.0972
+   "mv": 43256583.36,
+   "officialWeight": 0.09,
+   "weight": 0.094692
   },
   {
    "symbol": "WDC",
@@ -1572,9 +1572,9 @@
    "sector": "Information Technology",
    "industry": "Computers & Peripherals",
    "shares": 140994.0,
-   "mv": 42133237.02,
+   "mv": 42089528.88,
    "officialWeight": 0.09,
-   "weight": 0.092372
+   "weight": 0.092137
   },
   {
    "symbol": "KR",
@@ -1584,9 +1584,9 @@
    "sector": "Consumer Staples",
    "industry": "Consumer Staples Distribution & Retail",
    "shares": 563268.0,
-   "mv": 39609005.76,
+   "mv": 39152758.68,
    "officialWeight": 0.09,
-   "weight": 0.086838
+   "weight": 0.085709
   },
   {
    "symbol": "ICE",
@@ -1596,9 +1596,9 @@
    "sector": "Financials",
    "industry": "Capital Markets",
    "shares": 208936.0,
-   "mv": 37192697.36,
+   "mv": 37838309.6,
    "officialWeight": 0.08,
-   "weight": 0.081541
+   "weight": 0.082831
   },
   {
    "symbol": "ORLY",
@@ -1608,9 +1608,9 @@
    "sector": "Consumer Discretionary",
    "industry": "Specialty Retail",
    "shares": 402581.0,
-   "mv": 37166277.92,
+   "mv": 36260470.67,
    "officialWeight": 0.08,
-   "weight": 0.081483
+   "weight": 0.079377
   },
   {
    "symbol": "ILMN",
@@ -1620,21 +1620,21 @@
    "sector": "Health Care",
    "industry": "Life Sciences Tools & Services",
    "shares": 127916.0,
-   "mv": 27150171.0,
+   "mv": 27547989.76,
    "officialWeight": 0.06,
-   "weight": 0.059524
+   "weight": 0.060305
   },
   {
-   "symbol": "CASH",
-   "name": "CASH",
-   "type": "cash",
-   "secType": "CURRENCIES",
-   "sector": "",
-   "industry": "",
-   "shares": 17870438.0,
-   "mv": 17870438.49,
-   "officialWeight": 0.04,
-   "weight": 0.039179
+   "symbol": "CTSH",
+   "name": "COGNIZANT TECHNOLOGY",
+   "type": "stock",
+   "secType": "DOMESTIC COMMON STOCK",
+   "sector": "Information Technology",
+   "industry": "IT Services",
+   "shares": 376736.0,
+   "mv": 24224124.8,
+   "officialWeight": 0.05,
+   "weight": 0.053029
   },
   {
    "symbol": "KEYS",
@@ -1643,10 +1643,10 @@
    "secType": "DOMESTIC COMMON STOCK",
    "sector": "Information Technology",
    "industry": "Electronic Equipment, Instruments & Components",
-   "shares": 32170.0,
-   "mv": 9345706.7,
-   "officialWeight": 0.02,
-   "weight": 0.020489
+   "shares": 41406.0,
+   "mv": 12221809.02,
+   "officialWeight": 0.03,
+   "weight": 0.026755
   },
   {
    "symbol": "USD - FOR FUTURES",
@@ -1659,6 +1659,18 @@
    "mv": 1570.0,
    "officialWeight": 0.0,
    "weight": 3e-06
+  },
+  {
+   "symbol": "CASH",
+   "name": "CASH",
+   "type": "cash",
+   "secType": "CURRENCIES",
+   "sector": "",
+   "industry": "",
+   "shares": -85848718.0,
+   "mv": -85848718.69,
+   "officialWeight": -0.19,
+   "weight": -0.18793
   }
  ]
 }
