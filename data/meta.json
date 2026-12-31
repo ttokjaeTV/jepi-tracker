@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "splits": [],
  "names_ko": {
   "MA": "마스터카드",
@@ -140,29 +140,29 @@
  "jepi_fee": 0.0035,
  "official": {
   "sec_yield": {
-   "value": 0.0957,
-   "asOf": "2026-12-28"
+   "value": 0.0958,
+   "asOf": "2026-12-29"
   },
   "rolling_12m": {
    "value": 0.0808,
-   "asOf": "2026-12-29"
+   "asOf": "2026-12-30"
   },
   "dist_yield": {
-   "value": 0.0843,
-   "asOf": "2026-12-29"
+   "value": 0.0849,
+   "asOf": "2026-12-30"
   },
   "nav": {
-   "value": 57.1047,
-   "asOf": "2026-12-29"
+   "value": 56.7192,
+   "asOf": "2026-12-30"
   },
   "aum": {
-   "value": 46456138786,
-   "asOf": "2026-12-29"
+   "value": 46150955778,
+   "asOf": "2026-12-30"
   },
   "expense": 0.0035,
   "source": "J.P. Morgan Asset Management JEPI 상품 데이터",
   "url": "https://am.jpmorgan.com/us/en/asset-management/adv/products/jpmorgan-equity-premium-income-etf-etf-shares-46641q332",
-  "checked": "2026-12-30"
+  "checked": "2026-12-31"
  },
  "schedule": {
   "rows": [
